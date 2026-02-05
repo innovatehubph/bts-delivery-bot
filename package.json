@@ -1,0 +1,30 @@
+{
+  "name": "bts-delivery-bot",
+  "version": "1.0.0",
+  "description": "BTS Delivery Telegram Bot - Notifications & Account Linking",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc -w"
+  },
+  "keywords": ["telegram", "bot", "delivery", "notifications"],
+  "author": "BTS Delivery",
+  "license": "ISC",
+  "dependencies": {
+    "@grammyjs/menu": "^1.2.2",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "grammy": "^1.21.1",
+    "pg": "^8.11.3",
+    "redis": "^4.6.12",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/pg": "^8.10.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
